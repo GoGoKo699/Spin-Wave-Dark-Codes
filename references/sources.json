@@ -1,0 +1,38 @@
+[
+  {
+    "id": "R1",
+    "citation": "C.-X. Run et al., Realizing on-demand all-to-all selective interactions between distant spin ensembles",
+    "url": "https://arxiv.org/abs/2512.07326",
+    "context": "Demonstrates spatially selective waveguide couplings. The Fourier-band dissipator here is an ideal model, with no inference of those rates from the experiment."
+  },
+  {
+    "id": "R2",
+    "citation": "R. Holzinger et al., Control of Localized Multiple Excitation Dark States in Waveguide QED",
+    "url": "https://arxiv.org/abs/2209.09212",
+    "context": "Exhibits localized dark states at special spacings. This count instead fixes a full Fourier aperture."
+  },
+  {
+    "id": "R3",
+    "citation": "T. Mazaheri et al., The Laughlin State in Second Quantization",
+    "url": "https://arxiv.org/abs/1409.3577",
+    "context": "The squared collision zero and symmetric polynomial counting have a Laughlin counterpart. The discrete interpolation criterion identifies when that counting applies here."
+  },
+  {
+    "id": "R4",
+    "citation": "Dynamical fidelity susceptibility of decoherence-free subspaces",
+    "url": "https://arxiv.org/abs/1809.01261",
+    "context": "Perturbation theory explains the relevance of quadratic sensitivity. The constant-rate minimax statement here gives the entire time dependence."
+  },
+  {
+    "id": "R5",
+    "citation": "Multimode Dark Memory",
+    "url": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/d03ce80cbc833b353fa97785b65008461fc87e67/science/overlapping-profiles.md",
+    "context": "Arbitrary low-rank collective profiles support high storage rates. Here at least half the modes are bright."
+  },
+  {
+    "id": "R6",
+    "citation": "Loss-Limited Dark Memory",
+    "url": "https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/7b876d108f887db73223d3f3e346fb6fcce948d9/science/capacity.md",
+    "context": "Studies homogeneous independent loss and coding with recovery. Our score tests a passive physical return."
+  }
+]
