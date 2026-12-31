@@ -6,6 +6,10 @@ On a ring of at least 2d two-level emitters, a contiguous dark band supports exa
 
 [Science](science/README.md) · [Model and result](science/model.md) · [Proof](science/result.md) · [Study guide](learning/README.md)
 
+## [First-photon memory for a dark state](science/first-photon-memory.md)
+
+Full heralding yield requires and suffices with 2k−2 memory levels across the first delay for N ≥ 4k−2. At k = 3 and N = 10 the minimum is four. The [joint analysis](science/first-photon-memory.md) connects this model with [Dicke-Heralding-Limit](https://github.com/GoGoKo699/Dicke-Heralding-Limit).
+
 ## How the result works
 
 The spins forbid two excitations on the same site. In a sufficiently narrow Fourier band this discrete rule forces a double polynomial zero at every collision. The remaining symmetric polynomials count the independent states.
