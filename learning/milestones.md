@@ -43,3 +43,7 @@ Read in order. Each target identifies the step that makes the next question poss
 | M28 | Is no-jump probability the fidelity? | Compare the norm of the survivor to its overlap with the original state. | M27 | [Stationary misalignment](../science/result.md#stationary-misalignment) |
 | M29 | Which perturbation is worst? | Average opposite rotations in disjoint bright-dark planes and verify equality on the code. | M28 | [Stationary misalignment](../science/result.md#stationary-misalignment) |
 | M30 | Which sector should be stored? | Optimize the binomial count under the fidelity constraint and identify the lifetime scale. | M19, M21, M29 | [Choosing a sector](../science/result.md#choosing-a-sector) |
+
+## Applying the final milestone to [first-photon memory for a dark state](../science/first-photon-memory.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) (Cambridge, 2018) for the relation between channels, measurement effects and outcome probabilities. Use the squared Vandermonde polynomial to show why only affine first effects survive on the dark band. Compare your calculation with the [finite check](../verification/check_first_photon_memory.py).
