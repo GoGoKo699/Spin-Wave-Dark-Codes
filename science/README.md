@@ -4,6 +4,12 @@ If d collective modes cannot radiate, what is the dimension of the many-body dar
 
 The spins forbid two excitations on the same site. In a sufficiently narrow Fourier band this discrete rule forces a double polynomial zero at every collision. The remaining symmetric polynomials count the independent states.
 
+## When changing the illumination destroys the memory
+
+Three allowed illumination settings can drive the one-excitation overlap to zero in finite time of order δ⁻², whereas every constant rate matrix retains a positive overlap at every finite time.
+
+[Read the argument](switching-loss.md) · [Check the example](../verification/check_switching_loss.py)
+
 ## Proof sequence
 
 1. [Translating the lowering constraints](result.md#translating-the-lowering-constraints)

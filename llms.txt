@@ -12,3 +12,6 @@ On a ring of at least 2d two-level emitters, a contiguous dark band supports exa
 - To reproduce the finite examples, consult verification/README.md and run verification/verify.py with Python and NumPy.
 
 For a fixed excitation number k and angular error bounded in projection norm by δ, the worst squared fidelity after time t is exp(−tkδ²). This exact lifetime uses a stationary convex mixture of Markov rates, no drive and no recovery.
+
+Three allowed illumination settings can drive the one-excitation overlap to zero in finite time of order δ⁻², whereas every constant rate matrix retains a positive overlap at every finite time.
+https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/main/science/switching-loss.md
